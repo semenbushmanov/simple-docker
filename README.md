@@ -1,2 +1,2 @@
-# simple-docker
+# SimpleDocker
 School21 edicational project (Docker)
